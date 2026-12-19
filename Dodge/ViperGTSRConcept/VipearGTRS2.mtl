@@ -10,3 +10,113 @@ Ni 1.500000
 illum 2
 map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
 map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+
+newmtl GT4_BrakeLights
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+
+newmtl GT4_FogLights_On
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+
+newmtl GT4_Glass
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+
+newmtl GT4_Headlights_On
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+
+newmtl GT4_Inside
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+
+newmtl GT4_Lights
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+
+newmtl GT4_Lights_Glass
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Lights.png
+
+newmtl GT4_Mirror
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+
+newmtl GT4_Misc
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+
+newmtl GT4_Stripes
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+
+newmtl GT4_Trims
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
+map_d C:/Blender/BlenderProjects/GT4/ViperGTRSConcept/GT4_Body.png
